@@ -1,4 +1,4 @@
-FROM ubuntu:22.04
+FROM mcr.microsoft.com/dotnet/runtime-deps:11.0-noble-chiseled
 EXPOSE 80
 ENV ASPNETCORE_URLS=http://*:80
 

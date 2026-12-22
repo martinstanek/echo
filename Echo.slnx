@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/misc/">
+    <File Path="misc/Dockerfile" />
+    <File Path="readme.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Echo.Host/Echo.Host.csproj" />
+  </Folder>
+</Solution>
