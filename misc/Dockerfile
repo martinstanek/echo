@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/aspnet:11.0-resolute-chiseled-extra
+FROM ubuntu:24.04
 EXPOSE 80
 ENV ASPNETCORE_URLS=http://*:80
 
